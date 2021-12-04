@@ -1,4 +1,4 @@
-# File Structure
+## File Structure
 
 > ### Classes
 > - [`classes-data.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes-data.js)
