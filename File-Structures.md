@@ -10,7 +10,7 @@ handles CRUD operations for `Champion` and `Tag` objects. <br/>
 contains methods to parse data from other sources. <br/>
 These are used within `edit.js` only.
 
-- [`classes-list.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes.js)
+- [`classes-lists.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes-lists.js)
 is used within `index.js` to handle `Champion` and `Tag` objects' lists. 
 
 - [`classes.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes.js)
