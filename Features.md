@@ -2,11 +2,12 @@
 - Export champions & abilities
 - View champion releae date & rework date
 - Sort list (A-Z, Release Date, Rework Date)
+- Ability Attributes List next to search
 
 ### 🔍 Search
 - Search by Champion Name
 - Filter by Roles & Lanes
-- Search by ability attributes (ie. Stun, Empowered AA..) `in progress`
+- Search by ability attributes (ie. Stun, Empowered AA..) `new`
 - Prev. / Next item selection with arrow keys
 
 ### 🙂 Champion
