@@ -17,4 +17,4 @@ is used within `index.js` to handle `Champion` and `Tag` objects' lists.
 contains every other JS Class.
 
 ### Page Controllers
-- `edit.js` `index.js` <br/>
+- `index.js` `edit.js`<br/>
