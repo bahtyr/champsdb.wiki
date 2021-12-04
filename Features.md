@@ -1,7 +1,18 @@
-### Main
+### Todo
+- Export champions & abilities
+- View champion releae date & rework date
+- Sort list (A-Z, Release Date, Rework Date)
+
+### Search
 - Search by Champion Name
 - Filter by Roles & Lanes
+- Search by ability attributes (ie. Stun, Empowered AA..) `in progress`
 - Prev. / Next item selection with arrow keys
+
+### Champion
+- Copy ability names
+- Links to champions' Fandom Wiki page
+- Links to champions' Official Universe page
 
 ### Quality of Life
   - typing even without a focus auto directs to search
@@ -18,3 +29,4 @@
    - pressing arrow down key while champcard is open does not scroll the page
  - when search is empty selection clears
  - selecting filters clears selection
+ - search timeout. clear search and restart when starting to type after certain time `in progress`
