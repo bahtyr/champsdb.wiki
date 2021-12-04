@@ -1,6 +1,7 @@
 ### Classes
 - [`classes-data.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes-data.js)
-<br/> A represention of our `Champion` and `Tag` objects. They are not used to create objects and their creation is handled by `classes-editors.js`
+<br/> A represention of our `Champion` and `Tag` objects.
+<br/> They are not used to create objects and their creation is handled by `classes-editors.js`
 <br/> They contain `load()` methods and `static` utility methods for their respective classes.
 
 - [`classes-editors.js`](https://github.com/bahtyr/champsdb/blob/main/js/classes-editors.js)
