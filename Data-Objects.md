@@ -23,7 +23,7 @@
 ```
 - Notes:
   - `id` of a champion does not always match their name, ie: `MonkeyKing` for `Wukong` or it can be `DrMundo` for `Dr. Mundo`.
-  - `tags` data is given by RiotApi in array format.
+  - `tags` are a champion's 'Roles'. It is provided by RiotApi in an array format.
   - `lanes` data is manually added later, in string format separetedy by a _space_.
   - `abilities[]` ability key letter is not stored.
   - `splashPosition` _was_ meant to be used to align champions splash images, when their images were shown on the champ card.
