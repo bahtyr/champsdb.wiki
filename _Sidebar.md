@@ -1,9 +1,9 @@
 <ul>
-  <li> <a href="https://github.com/bahtyr/champsdb/wiki">Home</a></li>
+  <li> <a href="../wiki">Home</a></li>
   <li> <a href="../wiki/Ability-Attributes">Ability Attributes</a></li>
-  <li> <a href="https://github.com/bahtyr/champsdb/wiki/Features">Features</a></li>
+  <li> <a href="../wiki/Features">Features</a></li>
 </ul>
 <ul>
-  <li> <a href="https://github.com/bahtyr/champsdb/wiki/Data-Objects">Data Objects</a></li>
-  <li> <a href="https://github.com/bahtyr/champsdb/wiki/File-Structures">File Structures</a></li>
+  <li> <a href="../wiki/Data-Objects">Data Objects</a></li>
+  <li> <a href="../wiki/File-Structures">File Structures</a></li>
 </ul>
