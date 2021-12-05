@@ -1,10 +1,3 @@
-* [Home]()
-* [Ability Attributes]()
-* [Features]()
-
-* [](https://github.com/bahtyr/champsdb/wiki/)
-* [](https://github.com/bahtyr/champsdb/wiki/)
-
 <ul>
   <li> <a href="https://github.com/bahtyr/champsdb/wiki">Home</a></li>
   <li> <a href="https://github.com/bahtyr/champsdb/wiki/Ability-Attributes">Ability Attributes</a></li>
