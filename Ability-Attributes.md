@@ -1,4 +1,4 @@
-Currently the following attributes are available.
+Currently the following attributes are available:
 
 ## Crowd Control
 - Airborne
