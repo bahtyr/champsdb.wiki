@@ -1,32 +1,45 @@
 Currently the following attributes are available.
 
-### Crowd Control
-Airborne<br/>
-Knock Aside<br/>
-Knock Back<br/>
-Knock Up<br/>
-Pull<br/>
-Knockdown<br/>
-Cripple<br/>
-Disarm<br/>
-Disrupt<br/>
-Forced Action<br/>
-Forced<br/>
-Charm<br/>
-Fear<br/>
-Flee<br/>
-Taunt<br/>
-Berserk<br/>
-Ground<br/>
-Kinematics<br/>
-Nearsight<br/>
-Silence<br/>
-Polymorph<br/>
-Drowsy<br/>
-Sleep<br/>
-Slow<br/>
-Root<br/>
-Stasis<br/>
-Stun<br/>
-Suppression<br/>
-Blind<br/>
+## Crowd Control
+- Airborne
+  - Knock Aside
+  - Knock Back
+  - Knock Up
+  - Pull
+- Knockdown
+- Cripple
+- Disarm
+- Disrupt
+- Forced Action | Forced
+  - Charm
+  - Fear
+  - Flee
+  - Taunt
+- Ground
+- Kinematics
+- Nearsight
+- Silence
+  - Polymorph
+- Drowsy | Sleep
+- Root
+- Stun
+- Stasis
+- Slow
+- Suppression
+- Blind
+
+## Champion Status
+- Invulnerable
+- Stasis | Untargetable | Invulnerable
+- Untargetable
+- Revive
+- Immunity
+  - Total Immunity | Unstoppable
+  - Displacement Immunity | Unstoppable
+  - Immobilize Immunity | Unstoppable
+  - Slow Immunity
+  - Cripple Immunity
+- Spell Shield
+- CC Removal | CC Remove | Remove | Cleanse
+- Resurrection | Resurrect | Revive
+- Zombie
