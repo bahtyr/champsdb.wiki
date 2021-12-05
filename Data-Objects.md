@@ -1,4 +1,34 @@
 
+## Champion
+```json
+[
+  {
+    "id": "Aatrox",
+    "name": "Aatrox",
+    "title": "the Darkin Blade",
+    "tags": ["Fighter", "Tank"],
+    "portrait": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/champion/Aatrox.png",
+    "splash": "http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Aatrox_0.jpg",
+    "abilities": [
+      { "name": "Deathbringer Stance", "img": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/passive/Aatrox_Passive.png" },
+      { "name": "The Darkin Blade", "img": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/spell/AatroxQ.png" },
+      { "name": "Infernal Chains", "img": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/spell/AatroxW.png" },
+      { "name": "Umbral Dash", "img": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/spell/AatroxE.png" },
+      { "name": "World Ender", "img": "http://ddragon.leagueoflegends.com/cdn/11.23.1/img/spell/AatroxR.png" }
+    ],
+    "splashPosition": "-653px -71px",
+    "lanes": "Top Middle"
+  }
+]
+```
+- Notes:
+  - `tags` data is given by RiotApi in array format.
+  - `lanes` data is manually added later, in string format separetedy by a _space_.
+  - `abilities[]` ability key letter is not stored.
+  - `splashPosition` _was_ meant to be used to align champions splash images, when their images were shown on the champ card.
+<br/>
+
+
 ## Tags
 ```json
 {
@@ -18,7 +48,8 @@
   ]
 }
 ```
-- Tags are created and stored in this structure within `data-tags.json` file.
+- Tags are created and stored in this structure within `data-tags.json` file. <br/>
+  When using them only the `tags` object is kept, `champs` and `aliases` are deleted to not keep them in memory.
 - Usage:
   - For every champ, loop through their tags and add matching tag aliases.
-  - Add every champ's name or index to their matching tag object.
+  - Then add every champion to their matching tags' `champNames` or `champIndexes` array.
