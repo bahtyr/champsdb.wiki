@@ -44,7 +44,7 @@
      },
   }
   "aliases": [
-     { "tagId": 0, "aliasId": 1 }
+     { "tagId": 1, "aliasId": 0 }
   ]
 }
 ```
