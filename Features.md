@@ -29,7 +29,7 @@
   - pressing right arrow key selects the next champ, if caret is at the end
   - the followings clear search focus withouting clearing selection to allow arrow keys navigation
     - clicking on a blank space does not immediately clear selection
-    - pressing tab key focuses on an invisible element (to allow arro key navigation)
+    - pressing tab key focuses on an invisible element (to allow arrow key navigation)
 - Arrow Keys
   - arrow left / right keys navigates through visible champs
   - arrow down closes champcard before scrolling the page
