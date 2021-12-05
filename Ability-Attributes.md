@@ -29,11 +29,11 @@ Currently the following attributes are available:
 - Blind
 
 ## Champion Status
-- Invulnerable
-- Stasis | Untargetable | Invulnerable
+- Invulnerable | Damage Immunity | Immune
+- Stasis | Untargetable
 - Untargetable
 - Revive
-- Immunity
+- Immunity | Immune
   - Total Immunity | Unstoppable
   - Displacement Immunity | Unstoppable
   - Immobilize Immunity | Unstoppable
