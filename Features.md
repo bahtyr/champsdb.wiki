@@ -31,6 +31,6 @@
     - clicking on a blank space does not immediately clear selection
     - pressing tab key focuses on an invisible element (to allow arro key navigation)
 - Arrow Keys
-  - arrow keys navigates through visible champs
+  - arrow left / right keys navigates through visible champs
+  - arrow down closes champcard before scrolling the page
   - changing selection by clicking does not break arrow keys navigation on a filtered list
-  - pressing arrow down key while champcard closes the card and does not scroll the page
