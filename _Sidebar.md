@@ -1,6 +1,6 @@
 <ul>
   <li> <a href="https://github.com/bahtyr/champsdb/wiki">Home</a></li>
-  <li> <a href="../Ability-Attributes">Ability Attributes</a></li>
+  <li> <a href=".../wiki/Ability-Attributes">Ability Attributes</a></li>
   <li> <a href="https://github.com/bahtyr/champsdb/wiki/Features">Features</a></li>
 </ul>
 <ul>
