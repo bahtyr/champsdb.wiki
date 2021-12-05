@@ -6,7 +6,7 @@
 * [File Structures](https://github.com/bahtyr/champsdb/wiki/File-Structures)
 
 <ul>
-  <li> [Home](https://github.com/bahtyr/champsdb/wiki) </li>
-  <li> [Ability Attributes](https://github.com/bahtyr/champsdb/wiki/Ability-Attributes) </li>
-  <li> [Features](https://github.com/bahtyr/champsdb/wiki/Features) </li>
+  <li> <a href="url">Home</a></li>
+  <li> <a href="url">Ability Attributes</a></li>
+  <li> <a href="url">Features</a></li>
 </ul>
