@@ -22,6 +22,7 @@
 ]
 ```
 - Notes:
+  - `id` of a champion does not always match their name, ie: `MonkeyKing` for `Wukong` or it can be `DrMundo` for `Dr. Mundo`.
   - `tags` data is given by RiotApi in array format.
   - `lanes` data is manually added later, in string format separetedy by a _space_.
   - `abilities[]` ability key letter is not stored.
