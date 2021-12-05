@@ -32,7 +32,6 @@ Currently the following attributes are available:
 - Invulnerable | Damage Immunity | Immune
 - Stasis | Untargetable
 - Untargetable
-- Revive
 - Immunity | Immune
   - Total Immunity | Unstoppable
   - Displacement Immunity | Unstoppable
