@@ -18,3 +18,24 @@ contains every other JS Class.
 
 ### Page Controllers
 - `index.js` `edit.js`<br/>
+
+
+<br/>
+
+### Index Page Layout
+```
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│                                              #body-wrapper                                                 │
+├────────────────────────┤                     #center-wrapper                      ├────────────────────────│
+├────────────────────────┼───────────────────┤ #content-wrapper ├───────────────────┼────────────────────────│
+│                        │                   │                  │                   │                        │
+│                        │                   │                  │                   │                        │
+│  .header               │ .header           │   .header        │                   │                        │
+│  #header__sidebar-2    │ #header__sidebar  │   #header__main  │                   │                        │
+│                        │                   │                  │                   │                        │
+│  .sides-outer          │ .sides-inner      │                  │ .sides-inner      │  .sides-outer          │
+│  .left                 │ .left             │   .center        │ .right            │  .right                │
+│                        │ #sidebar          │                  │                   │                        │
+│                        │                   │                  │                   │                        │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+```
