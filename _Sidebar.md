@@ -4,6 +4,7 @@
   <li> <a href="../wiki/Ability-Attributes">Ability Attributes</a></li>
 </ul>
 <ul>
+  <li> <a href="../wiki/Sources">Sources</a></li>
   <li> <a href="../wiki/Patch-History">Patch History</a></li>
 </ul>
 <ul>
