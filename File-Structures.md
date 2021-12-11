@@ -22,6 +22,19 @@ contains every other JS Class.
 
 <br/>
 
+### Index.JS
+- Responsible for everything including 'search / filter' functions.
+- `champs = ChampionListManager()`
+  - Holds `Champions` data,
+  - Responsible for managing visible / hidden champions.
+- `champsPrinter = ElementPrinter()`
+  - contains DOM elements.
+  - `index.js` uses to print, sort items etc...
+  - `ChampionListManager` uses to show / hide items.
+
+
+<br/>
+
 ### Index Page Layout
 ```
 ┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
