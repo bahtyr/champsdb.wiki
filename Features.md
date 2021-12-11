@@ -1,8 +1,8 @@
 ### 📔 Todo
 - Export champions & abilities
-- View champion releae date & rework date
-- Sort list (A-Z, Release Date, Rework Date)
-- Ability Attributes List next to search
+- View champion releae date & rework date [`new`]()
+- Sort list (A-Z, Release Date, Rework Date) [`new`]()
+- Ability Attributes List next to search [`new`]()
 
 ### 🔍 Search
 - Search by Champion Name
@@ -21,6 +21,7 @@
    - clicking on a blank space clears selection
    - selecting filters clears selection
    - when search is empty selection clears
+   - clear on scrol ldown [`new`]()
 - Search
    - typing even without a focus auto directs to search
    - search timeout: clear search and restart when starting to type after 5s [`new`]()
