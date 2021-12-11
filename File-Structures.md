@@ -22,7 +22,7 @@ contains every other JS Class.
 
 <br/>
 
-### Index.JS
+### index.js
 - Responsible for everything including 'search / filter' functions.
 - `champs = ChampionListManager()`
   - Holds `Champions` data,
