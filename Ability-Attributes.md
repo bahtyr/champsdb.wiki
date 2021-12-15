@@ -1,8 +1,9 @@
-## Links
+# Links
 https://leagueoflegends.fandom.com/wiki/Crowd_control <br/>
 https://leagueoflegends.fandom.com/wiki/Types_of_Crowd_Control <br/>
 https://leagueoflegends.fandom.com/wiki/Basic_attack <br/>
 
+# Available Attributes
 Currently the following attributes are available:
 
 ## Crowd Control
