@@ -41,8 +41,8 @@
   "champs": {
      "Aatrox": {
        "index": 0,
-       "tags": [1,4,5,13,26]
-       "tagsAbilities": [
+       "tagArrays": [
+         [1,4,5,13,26],
          [1,2,3],
          [1,2,3],
          [1,2,3],
@@ -61,5 +61,6 @@
 - Usage:
   - For every champ, loop through their tags and add matching tag aliases.
   - Then add every champion to their matching tags' `champNames` or `champIndexes` array.
-- `[new / test]()`
-  - `tabsAbilities` is an array object which has 5 elements / arrays for each ability (P,Q,W,E,R)
+- `tagArrays` contains 6 arrays which contain an array of `tag` ids
+  - [0]: first element is for general champion related tags
+  - [1-5]: remaining 5 arrays are for 'P,Q,W,E,R' respectively
