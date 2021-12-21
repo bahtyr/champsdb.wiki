@@ -18,8 +18,7 @@ Currently the following attributes are available:
 - Disrupt
 - Forced Action | Forced
   - Charm
-  - Fear
-  - Flee
+  - Fear | Flee
   - Taunt
 - Ground
 - Kinematics
