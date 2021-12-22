@@ -15,3 +15,6 @@ Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/cha
 **U.GG** https://u.gg/lol/champions/aatrox/build <br/>
 **Blitz** https://blitz.gg/lol/champions/Aatrox <br/>
 **Champion.GG** https://champion.gg/champion/aatrox <br/>
+
+## Fandom Wiki
+https://leagueoflegends.fandom.com/wiki/Manaless
