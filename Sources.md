@@ -5,9 +5,13 @@ Patch Versions : https://ddragon.leagueoflegends.com/api/versions.json <br/>
 List of Champions: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion.json <br/>
 Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion/Aatrox.json
 
-## OP.GG
-Lane Info: https://na.op.gg/champion/statistics
-
-## Fandom Wiki
-https://leagueoflegends.fandom.com/wiki/Aatrox <br/>
-https://leagueoflegends.fandom.com/wiki/Aatrox/LoL
+## Others
+**Fandom Wiki** https://leagueoflegends.fandom.com/wiki/Aatrox <br/>
+**Fandom Wiki** https://leagueoflegends.fandom.com/wiki/Aatrox/LoL <br/>
+**Liquipedia** https://liquipedia.net/leagueoflegends/Aatrox <br/>
+ <br/>
+**OP.GG** https://na.op.gg/champion/statistics (champion lane info) <br/>
+**OP.GG** https://na.op.gg/champion/aatrox/ <br/>
+**U.GG** https://u.gg/lol/champions/aatrox/build <br/>
+**Blitz** https://blitz.gg/lol/champions/Aatrox <br/>
+**Champion.GG** https://champion.gg/champion/aatrox <br/>
