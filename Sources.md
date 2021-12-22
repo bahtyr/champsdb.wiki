@@ -18,3 +18,4 @@ Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/cha
 
 ## Fandom Wiki
 https://leagueoflegends.fandom.com/wiki/Manaless
+https://leagueoflegends.fandom.com/wiki/List_of_champions/Ratings
