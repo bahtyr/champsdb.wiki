@@ -3,7 +3,9 @@
 ## Riot API
 Patch Versions : https://ddragon.leagueoflegends.com/api/versions.json <br/>
 List of Champions: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion.json <br/>
-Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion/Aatrox.json
+Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion/Aatrox.json <br/>
+<br/>
+**Champion Spotlights**: https://www.youtube.com/playlist?list=PLbAFXJC0J5GaVjPNNw_i-oLNKc7bVQcFk <br/>
 
 ## Others
 **Fandom Wiki** https://leagueoflegends.fandom.com/wiki/Aatrox <br/>
