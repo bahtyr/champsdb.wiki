@@ -1,3 +1,8 @@
+## Which data is gathered from which site
+| Data | Source |
+| ----------- | ----------- |
+| | |
+| | |
 
 
 ## Riot API
