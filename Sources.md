@@ -18,6 +18,17 @@
 [Riot Games](https://developer.riotgames.com/)  <br/>
 - Everything Else
 
+<br/>
+<br/>
+<br/>
+
+## ETC
+- https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/
+- https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/1.json
+- https://www.leagueoflegends.com/page-data/en-us/champions/aatrox/page-data.json
+- Videos Domain: https://d28xe8vt774jo5.cloudfront.net/champion-abilities
+
+<br/>
 
 ## Riot API
 Patch Versions : https://ddragon.leagueoflegends.com/api/versions.json <br/>
