@@ -23,10 +23,22 @@
 <br/>
 
 ## ETC
+Character Basic Info
 - https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/
 - https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/1.json
 - https://www.leagueoflegends.com/page-data/en-us/champions/aatrox/page-data.json
-- Videos Domain: https://d28xe8vt774jo5.cloudfront.net/champion-abilities
+Character Ability Videos
+- https://d28xe8vt774jo5.cloudfront.net/champion-abilities 
+- https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0010/ability_0010_P1.webm
+Character Game Details
+- https://raw.communitydragon.org/latest/game/data/characters/
+- https://raw.communitydragon.org/latest/game/data/characters/aatrox/aatrox.bin.json
+Character Assets
+- https://raw.communitydragon.org/latest/game/assets/characters/aatrox/
+- All Abilitiy Icons: https://raw.communitydragon.org/latest/game/assets/characters/aatrox/hud/icons2d/
+- Ability Indicators: https://raw.communitydragon.org/latest/game/assets/characters/aatrox/spells/
+Character Buff Debuff Icons
+`todo: find`
 
 <br/>
 
