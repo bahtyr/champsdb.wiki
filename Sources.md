@@ -12,7 +12,7 @@
 [OP.GG](na.op.gg)  <br/>
 - Champion Lane Info
 
-[CommunityDragon](communitydragon.org)  <br/>
+[CommunityDragon](https://www.communitydragon.org/)  <br/>
 - n/a `to do`
 
 [Riot Games](https://developer.riotgames.com/)  <br/>
