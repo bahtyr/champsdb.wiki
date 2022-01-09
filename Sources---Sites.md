@@ -14,7 +14,7 @@
 **[Games Of Legends](https://gol.gg/)** [`Champion`](https://gol.gg/champion/champion-stats/17/season-ALL/split-ALL/tournament-ALL/) <br/>
 **[LoLRift](https://www.lolrift.com/)** [`Champion`](https://www.lolrift.com/champion/36/Dr.-Mundo) <br/>
 
-### Fandom Wiki
+### More
 > https://leagueoflegends.fandom.com/wiki/Manaless <br/>
 > https://leagueoflegends.fandom.com/wiki/Range <br/>
 > https://leagueoflegends.fandom.com/wiki/List_of_champions/Ratings
