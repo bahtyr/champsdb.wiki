@@ -1,5 +1,18 @@
-### 📔 Todo
-- Export champions & abilities
+### 📔 Planned Features
+- Advanced ability details
+  - Such as Cast Type & Range, Targeting Type, isMissile and more..
+- Patch Info
+  - Recent Changes
+  - Show if the change is a buff or nerf
+- Table View
+- Search
+  - Advanced search
+  - Multi tag selection
+- Export results as champions / abilities
+
+<br/>
+
+### 📔 Etc.
 - View champion releae date & rework date [`new`]()
 - Sort list (A-Z, Release Date, Rework Date) [`new`]()
 - Ability Attributes List next to search [`new`]()
