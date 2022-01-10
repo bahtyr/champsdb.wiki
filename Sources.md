@@ -4,7 +4,7 @@ List of Champions: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/cha
 Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/champion/Aatrox.json <br/>
 <br/>
 
-Nexus Champ. Page: https://nexus.leagueoflegends.com/en-us/champion/akali/
+**Nexus Champ. Page**: https://nexus.leagueoflegends.com/en-us/champion/akali/   
 **Champion Spotlights**: https://www.youtube.com/playlist?list=PLbAFXJC0J5GaVjPNNw_i-oLNKc7bVQcFk <br/>
 
 ## ETC
