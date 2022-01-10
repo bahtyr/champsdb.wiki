@@ -1,1 +1,0 @@
-Exact information regarding how a certain information is acquired.
