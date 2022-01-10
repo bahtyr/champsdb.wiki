@@ -27,6 +27,9 @@
   - `lanes` data is manually added later, in string format separetedy by a _space_.
   - `abilities[]` ability key letter is not stored.
   - `splashPosition` _was_ meant to be used to align champions splash images, when their images were shown on the champ card.
+  - id_ naming convention:
+  - kebab-case, pascal-case, game (from riot's champ. summary file)
+  - pascal / kebab case might be different for a few champs like wukong and nunu&willump
 <br/>
 
 
