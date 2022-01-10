@@ -92,10 +92,10 @@ Contains more info such as; splash, links, skins
       "champion_name": "Aatrox",
       "recommended_lanes": ["is always empty..."],
       "recommended_roles": ["Fighter", "Tank"],
-      "champion_passive": {},
-      
+
+      "champion_passive": {},      
       "champion_q": {
-      	 "champion_q_video_webm": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_Q1.mp4",
+      	 "champion_q_video_mp4": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_Q1.mp4",
          "champion_q_video_webm": "https://d28xe8vt774jo5.cloudfront.net/champion-abilities/0266/ability_0266_Q1.webm"
       },
       "champion_w": {},
