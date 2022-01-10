@@ -6,7 +6,10 @@ Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/cha
 **Champion Spotlights**: https://www.youtube.com/playlist?list=PLbAFXJC0J5GaVjPNNw_i-oLNKc7bVQcFk <br/>
 
 ## ETC
-- Character Basic Info
+- Champ Lane Role Info
+- https://raw.communitydragon.org/pbe/plugins/rcp-be-lol-game-data/global/default/v1/champion-summary.json
+- https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-champion-statistics/global/default/rcp-fe-lol-champion-statistics.js
+<br/> Character Basic Info
 - https://raw.communitydragon.org/latest/game/data/characters/
 - https://raw.communitydragon.org/latest/game/data/characters/aatrox/aatrox.bin.json
 - https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/
