@@ -7,6 +7,8 @@ Detailed Champion: http://ddragon.leagueoflegends.com/cdn/11.11.1/data/en_US/cha
 
 ## ETC
 - Character Basic Info
+- https://raw.communitydragon.org/latest/game/data/characters/
+- https://raw.communitydragon.org/latest/game/data/characters/aatrox/aatrox.bin.json
 - https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/
 - https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/champions/1.json
 - https://www.leagueoflegends.com/page-data/en-us/champions/aatrox/page-data.json
