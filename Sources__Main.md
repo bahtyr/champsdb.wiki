@@ -122,7 +122,7 @@ Contains ability info such as; targeting type, is-movement ability, is-projectil
 _The following folder contains ability icons including multi-cast abilities' icons._
 
 Ability Icons: [game/assets/characters/`aatrox`/hud/icons2d](https://raw.communitydragon.org/latest/game/assets/characters/aatrox/hud/icons2d/)   
-Ability Cast Indicators: [game/assets/characters/`aatrox`/spells](https://raw.communitydragon.org/latest/game/assets/characters/aatrox/spells/)  
+Ability Cast Indicators: [game/assets/characters/`aatrox`/spells](https://raw.communitydragon.org/latest/game/assets/characters/aatrox/spells/) [/data/spells/textures](https://raw.communitydragon.org/latest/game/data/spells/textures/)   
 Ability Buff / Debuff Icons: [`todo`]()
 
 <br/>
