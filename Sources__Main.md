@@ -4,7 +4,7 @@
 <br/>
 
 ## Patch Info
-Official [Patch Schedule](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/360018987893-Patch-Schedule-League-of-Legends)
+Official [Patch Schedule](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/360018987893-Patch-Schedule-League-of-Legends)   
 DDragon API: [versions.json](https://ddragon.leagueoflegends.com/api/versions.json)   
 CDragon: [patches.json](https://raw.githubusercontent.com/CommunityDragon/Data/master/patches.json), [repo](https://github.com/CommunityDragon/Data)   
 
