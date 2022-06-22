@@ -7,14 +7,12 @@
   - Region info can be retrieved from champions' Universe page, however there is no easy way to get their Species.
 - Various Tags
 
-[OP.GG](na.op.gg)  <br/>
-- Champion Lane Info `to be changed with cdragon` [`see`](https://github.com/bahtyr/champsdb/wiki/Sources__Main#champions-lane-playrate)
-
 [Games of Legends](https://gol.gg/esports/home/)  <br/>
 - Champion Damage Breakdown
 
 [CommunityDragon](https://www.communitydragon.org/)  <br/>
 - Champion Ratings (Difficulty, Style, Strengths)
+- Champion Lane Info [`see`](https://github.com/bahtyr/champsdb/wiki/Sources__Main#champions-lane-playrate)
 - in proccess `to do`
 
 [Riot Games](https://developer.riotgames.com/)  <br/>
